@@ -2,7 +2,7 @@
   <h1>🪕 EKTARA · একতারা</h1>
   <p><strong>One string, one rule, infinite music.</strong><br/>
   <em>Where algorithms meet sound · একটি সূত্র, অসীম সুর</em></p>
-  <p><a href="https://your-ektara-demo.vercel.app"><strong>🌐 Live Demo (Placeholder)</strong></a></p>
+  <p><a href="https://ektara-phi.vercel.app/"><strong>🌐 Live Demo (Placeholder)</strong></a></p>
 </div>
 
 **EKTARA (`একতারা`)** is an interactive audiovisual meditation where four recursive algorithms weave together melody, bass lines, rhythm, an interactive Ektara drone string, and living fractal visuals — all from a single seed and shared clock. Everything is deterministic: the same seed always reproduces the same composition, playable live in the browser and exportable to 16-bit stereo WAV with no audio files required.
